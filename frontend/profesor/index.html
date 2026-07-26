@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuickAsis | Profesor</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <main class="panel">
+    <div class="topbar">
+      <div>
+        <h1>Panel del profesor</h1>
+        <p id="bienvenida"></p>
+      </div>
+      <button id="salir" style="width:auto">Cerrar sesión</button>
+    </div>
+
+    <div class="grid">
+      <section class="box">
+        <h2>Nueva sesión</h2>
+        <label>Grupo
+          <select id="grupo"></select>
+        </label>
+        <button id="crearSesion">Generar QR</button>
+        <p id="mensaje"></p>
+      </section>
+
+      <section class="box">
+        <h2>Código QR</h2>
+        <img id="qr" class="qr" alt="QR de asistencia" hidden>
+        <p id="token" class="small"></p>
+        <p id="sesionActual"></p>
+      </section>
+    </div>
+
+    <section class="box" style="margin-top:1.2rem">
+      <div class="topbar">
+        <h2>Registros de asistencia</h2>
+        <button id="actualizar" style="width:auto">Actualizar</button>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Estudiante</th>
+            <th>Matrícula</th>
+            <th>Estado</th>
+            <th>Hora</th>
+          </tr>
+        </thead>
+        <tbody id="registros"></tbody>
+      </table>
+    </section>
+  </main>
+  <script src="/js/profesor.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuickAsis | Estudiante</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <main class="panel">
+    <div class="topbar">
+      <div>
+        <h1>Registrar asistencia</h1>
+        <p id="bienvenida"></p>
+      </div>
+      <button id="salir" style="width:auto">Cerrar sesión</button>
+    </div>
+
+    <section class="box" style="max-width:620px">
+      <p>Escanea el QR del profesor o pega el token generado.</p>
+      <label>Token de la sesión
+        <input id="tokenSesion" autocomplete="off">
+      </label>
+      <button id="registrar">Confirmar asistencia</button>
+      <p id="mensaje"></p>
+    </section>
+  </main>
+  <script src="/js/estudiante.js"></script>
+</body>
+</html>

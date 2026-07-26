@@ -1,0 +1,97 @@
+:root {
+  font-family: Inter, system-ui, Arial, sans-serif;
+  color: #11233f;
+  background: #eef3f9;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; }
+.layout {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+}
+.hero {
+  background: linear-gradient(145deg, #0b2d5b, #0b5fa7);
+  color: white;
+  padding: 8vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.hero h1 { font-size: clamp(3rem, 8vw, 6rem); margin: .2rem 0; }
+.hero > p { font-size: 1.25rem; max-width: 620px; line-height: 1.6; }
+.badge {
+  display: inline-block;
+  width: max-content;
+  background: rgba(255,255,255,.16);
+  padding: .55rem .9rem;
+  border-radius: 999px;
+}
+.demo {
+  margin-top: 2rem;
+  padding: 1rem 1.2rem;
+  border: 1px solid rgba(255,255,255,.25);
+  border-radius: 14px;
+  background: rgba(255,255,255,.08);
+}
+.card {
+  align-self: center;
+  margin: 3rem;
+  background: white;
+  padding: 2rem;
+  border-radius: 18px;
+  box-shadow: 0 18px 50px rgba(17,35,63,.14);
+}
+label { display: block; margin: 1rem 0; font-weight: 700; }
+input, select {
+  width: 100%;
+  margin-top: .5rem;
+  padding: .85rem;
+  border: 1px solid #c6d2e2;
+  border-radius: 10px;
+  font: inherit;
+}
+button {
+  width: 100%;
+  border: 0;
+  border-radius: 10px;
+  padding: .9rem 1rem;
+  background: #0b5fa7;
+  color: white;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+button:hover { filter: brightness(.94); }
+.mensaje { min-height: 1.5rem; }
+.panel {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+.topbar {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: center;
+}
+.grid {
+  display: grid;
+  gap: 1.2rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+.box {
+  background: white;
+  border-radius: 16px;
+  padding: 1.25rem;
+  box-shadow: 0 10px 35px rgba(17,35,63,.09);
+}
+.qr { max-width: 300px; width: 100%; display: block; margin: 1rem auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: .75rem; border-bottom: 1px solid #dde5ef; }
+.small { font-size: .9rem; color: #52637a; word-break: break-all; }
+@media (max-width: 800px) {
+  .layout { grid-template-columns: 1fr; }
+  .hero { padding: 3rem 1.5rem; }
+  .card { margin: 1.5rem; }
+}

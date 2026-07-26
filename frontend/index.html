@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuickAsis</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <main class="layout">
+    <section class="hero">
+      <span class="badge">Moodle QR Asis evolucionó</span>
+      <h1>QuickAsis</h1>
+      <p>Control de asistencia rápido, sencillo y seguro mediante códigos QR.</p>
+      <div class="demo">
+        <strong>Cuentas de prueba</strong>
+        <p>Profesor: profesor@quickasis.test / Profesor123*</p>
+        <p>Estudiante: estudiante@quickasis.test / Estudiante123*</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Iniciar sesión</h2>
+      <form id="loginForm">
+        <label>Correo
+          <input id="correo" type="email" required autocomplete="username">
+        </label>
+        <label>Contraseña
+          <input id="contrasena" type="password" required autocomplete="current-password">
+        </label>
+        <button type="submit">Entrar</button>
+      </form>
+      <p id="mensaje" class="mensaje"></p>
+    </section>
+  </main>
+  <script src="/js/login.js"></script>
+</body>
+</html>
