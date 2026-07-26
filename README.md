@@ -69,6 +69,6 @@ QuickAsis/
 └── README.md
 ```
 
-## Seguridad
+## Nota importante
 
-El archivo `.env` no se incluye en Git. El configurador lo crea localmente y guarda allí la contraseña de MySQL.
+El archivo `.env` no se sube a GitHub. Cada integrante debe ejecutar `setup.ps1` para crearlo en su computadora y colocar su propia contraseña de MySQL.
