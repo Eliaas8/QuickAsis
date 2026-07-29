@@ -65,9 +65,15 @@ async function cargarRegistros() {
       <td>${r.nombre} ${r.apellido}</td>
       <td>${r.matricula}</td>
       <td>${r.nombre_estado}</td>
-      <td>${new Date(r.fecha_hora_registro).toLocaleString()}</td>
-    </tr>
-  `).join("");
+      <td>${new Date(r.fecha_hora_registro).toLocaleString("es-PA", {
+        day: "2-digit",
+        month: "2-digit",
+        year: "numeric",
+        hour: "2-digit",
+        minute: "2-digit"
+    })}</td>
+  </tr>
+`).join("");
 }
 
 document.getElementById("actualizar").onclick = cargarRegistros;
